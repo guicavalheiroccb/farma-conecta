@@ -1,0 +1,34 @@
+# Configurações locais
+.env
+.env.*
+!.env.example
+
+# Bancos e dados locais
+data/*
+!data/.gitkeep
+
+# Arquivos gerados pelo usuário
+backups/
+exports/
+uploads/
+logs/
+*.log
+*.xlsx
+*.zip
+*.csv
+!examples/*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
